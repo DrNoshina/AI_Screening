@@ -1,0 +1,23 @@
+{
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "timm": "1.0.32",
+  "onnxruntime": "1.32.0",
+  "onnx": "1.23.2",
+  "logical_cpus": 2,
+  "torch_threads": 2,
+  "cpu_architecture": "x86_64",
+  "cpu_cpu_s": "2",
+  "cpu_model_name": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_thread_s_per_core": "2",
+  "cpu_core_s_per_socket": "1",
+  "cpu_socket_s": "1",
+  "cpu_l3_cache": "38.5 MiB (1 instance)",
+  "flag_avx2": true,
+  "flag_avx512f": true,
+  "flag_avx512_vnni": false,
+  "flag_avx_vnni": false,
+  "flag_amx_int8": false,
+  "gpu": "Tesla T4"
+}

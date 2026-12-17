@@ -1,0 +1,13 @@
+{
+  "name": "DAHF-Net, real face only | seed 1",
+  "seed": 1,
+  "stamp": "fc946447e70f",
+  "minutes": 19.34828706582387,
+  "best_epoch": 8,
+  "epochs_run": 16,
+  "best_val_score": 0.9698377984326589,
+  "train_minutes": 18.82928052743276,
+  "finished": "2026-12-17 07:46:14",
+  "experiment": "mirror-fix retraining",
+  "model_key": "DAHF-Net, real face only"
+}

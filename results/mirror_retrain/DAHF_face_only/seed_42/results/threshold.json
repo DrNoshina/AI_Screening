@@ -1,0 +1,4 @@
+{
+  "threshold": 0.3052611637115479,
+  "rule": "max balanced accuracy on validation"
+}

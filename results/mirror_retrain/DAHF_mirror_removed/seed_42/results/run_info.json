@@ -1,0 +1,13 @@
+{
+  "name": "DAHF-Net, mirrored pixels removed | seed 42",
+  "seed": 42,
+  "stamp": "74c3fa6561bb",
+  "minutes": 22.348031759262085,
+  "best_epoch": 12,
+  "epochs_run": 20,
+  "best_val_score": 0.9791932446388434,
+  "train_minutes": 21.748406541347503,
+  "finished": "2026-12-16 18:41:51",
+  "experiment": "mirror-fix retraining",
+  "model_key": "DAHF-Net, mirrored pixels removed"
+}

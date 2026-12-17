@@ -1,0 +1,13 @@
+{
+  "name": "ERM swin, real background only | seed 1",
+  "seed": 1,
+  "stamp": "5d31c436e6b9",
+  "minutes": 17.646313516298928,
+  "best_epoch": 13,
+  "epochs_run": 21,
+  "best_val_score": 0.8978798371909361,
+  "train_minutes": 17.453427990277607,
+  "finished": "2026-12-17 08:03:54",
+  "experiment": "mirror-fix retraining",
+  "model_key": "ERM swin, real background only"
+}

@@ -1,0 +1,161 @@
+{
+  "SEED": 42,
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 32,
+  "PHASH_THRESHOLD": 5,
+  "BACKBONES": {
+    "convnext": "convnext_tiny.fb_in22k_ft_in1k",
+    "facenet": "facenet_vggface2",
+    "swin": "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k",
+    "deit": "deit3_small_patch16_224.fb_in22k_ft_in1k"
+  },
+  "STUDENT_BACKBONE": "efficientnet_b0.ra_in1k",
+  "CFG_STAGE1": {
+    "epochs": 30,
+    "patience": 8,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "warmup": 2
+  },
+  "CFG_DAHF": {
+    "epochs": 30,
+    "patience": 8,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "warmup": 2
+  },
+  "CFG_STUDENT": {
+    "epochs": 30,
+    "patience": 8,
+    "lr_backbone": 0.0002,
+    "lr_head": 0.002,
+    "warmup": 2
+  },
+  "WEIGHT_DECAY": 0.05,
+  "LABEL_SMOOTHING": 0.1,
+  "GRAD_CLIP": 1.0,
+  "EMA_DECAY": 0.998,
+  "DROP_PATH": 0.1,
+  "MIX_PROB": 0.5,
+  "MIXUP_ALPHA": 0.4,
+  "CUTMIX_ALPHA": 1.0,
+  "TTA_MODE": "flip_zoom",
+  "CFG_CLEAN": {
+    "epochs": 10,
+    "patience": 4,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "warmup": 1
+  },
+  "CLEAN_THR": 0.1,
+  "CLEAN_MAX_FRAC": 0.06,
+  "PROJ_DIM": 256,
+  "AUX_ALPHA": 0.3,
+  "DANN_LAMBDA_MAX": 0.1,
+  "CDSM_P": 0.5,
+  "CDSM_BETA": 0.05,
+  "FED": {
+    "rounds": 30,
+    "local_epochs": 2,
+    "patience": 8,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "style_bank": 200,
+    "weighting": "equal",
+    "prox_mu": 0.01,
+    "server_ema": 0.5
+  },
+  "KD_T": 4.0,
+  "KD_ALPHA": 0.5,
+  "TAUS": [
+    0.5,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.01
+  ],
+  "NETWORKS": {
+    "WiFi": [
+      50.0,
+      20.0
+    ],
+    "4G": [
+      10.0,
+      50.0
+    ],
+    "3G": [
+      1.0,
+      150.0
+    ]
+  },
+  "N_FOLDS": 5,
+  "REV": {
+    "PAUSE_AT_GATES": true,
+    "GATES_PASSED": [],
+    "SEEDS_MAIN": [
+      42,
+      1,
+      2
+    ],
+    "SEEDS_AUX": [
+      42,
+      1
+    ],
+    "WEIGHTS_TO_DRIVE": "final",
+    "SCRATCH_DIR": "/content/asd_scratch",
+    "KEEP_LOCAL_WEIGHTS": true,
+    "SAVE_SMALL_ONNX_TO_DRIVE": true,
+    "PLUS": {
+      "aux_alpha": 0.075,
+      "bgr_p": 0.5,
+      "branch_dann": 1.0,
+      "branch_drop": 0.1
+    },
+    "ADOPT_PLUS": "auto",
+    "ADOPT_MARGIN": 0.002,
+    "XD_DIRECTIONS": [
+      "Kaggle",
+      "YTUIA"
+    ],
+    "LAMBDA_AUX_GRID": [
+      0.0,
+      0.075,
+      0.3
+    ],
+    "LAMBDA_MAX_GRID": [
+      0.0,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "RECAL_K": [
+      10,
+      20,
+      50
+    ],
+    "RECAL_REPEATS": 50,
+    "FEWSHOT_K": [
+      10,
+      20,
+      50
+    ],
+    "FEWSHOT_REPEATS": 5,
+    "FEWSHOT_EPOCHS": 10,
+    "RUN_XCEPTION": true,
+    "XCEPTION_NAME": "legacy_xception.tf_in1k",
+    "RUN_B6_QAT": true,
+    "QAT_EPOCHS": 6,
+    "RUN_B7": true,
+    "RUN_A4B": true,
+    "RUN_FED_PLUS": true,
+    "DEPLOY_WITH_PLUS": true,
+    "LAT_RUNS": 100,
+    "LAT_WARMUP": 10,
+    "BOOT": 1000
+  }
+}
